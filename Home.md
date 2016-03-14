@@ -1,1 +1,1 @@
-Welcome to the tackle wiki!
+[Commit Guidelines](https://github.com/TeresaNesteby/tackle/wiki/Commit-Guideline)
